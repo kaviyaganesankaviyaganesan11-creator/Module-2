@@ -9,8 +9,19 @@ To write a Python program that defines a **lambda function** which takes two arg
 3. Call the function with the user inputs and print the result.
 
 ## 🧾 Program
+```
+
+    modulo_value = a % b
+    return modulo_value
+
+a=int(input())
+b=int(input())
+print("modulo is", result(a, b))
+```
 Add code here
 
 ## Output
+<img width="635" height="480" alt="image" src="https://github.com/user-attachments/assets/bbcb068e-215a-4af7-9e52-b2b190b644ea" />
 
 ## Result
+program executed sucessfully.
